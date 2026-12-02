@@ -36,14 +36,23 @@ export default function Navigation({ lang, dictionary }: { lang: string; diction
   const here = pathname.slice(base.length + 1).split('/')[0]
   // only the opening has a photograph under the bar; every other page has the solid bar
   const light = !home || solid || open
-  const tone = light ? 'text-[var(--ink)]' : 'text-[#fbf7f0] [text-shadow:0_1px_10px_rgba(20,14,9,.65)]'
+  // on the opening photo: bordeaux logo and Menu on phones, cream with a soft shadow on larger screens
+  const tone = light ? 'text-[var(--ink)]' : 'text-[#542743] md:text-[#fbf7f0] md:[text-shadow:0_1px_10px_rgba(20,14,9,.65)]'
 
   return (
     <header className={`nav fixed top-0 left-0 z-40 w-full transition-colors duration-300 ${light ? 'border-b border-[var(--line)] bg-[var(--bg)]' : 'bg-transparent'} ${tone}`}>
       <div className={`wrap flex items-center justify-between transition-[height] duration-300 ${light ? 'h-[var(--nav-h)]' : 'h-[100px] md:h-[148px]'}`}>
         <a href={base} aria-label="Quinta da Touriga-Chã, J. Rosas" className="flex shrink-0 items-center">
-          <Image src={light ? '/images/logo-bordeaux.png' : '/images/logo-cream.png'} alt="J. Rosas, Fine Wines · Grands Vins" width={1000} height={846} priority
-            className={`w-auto transition-[height,transform] duration-300 ${light ? '' : '[filter:drop-shadow(0_1px_8px_rgba(20,14,9,.6))]'} ${light ? 'h-[72px]' : 'h-[76px] translate-y-[19px] md:h-[116px]'}`} />
+          {light ? (
+            <Image src="/images/logo-bordeaux.png" alt="J. Rosas, Fine Wines · Grands Vins" width={1000} height={846} priority className="h-[72px] w-auto transition-[height,transform] duration-300" />
+          ) : (
+            <>
+              <Image src="/images/logo-bordeaux.png" alt="J. Rosas, Fine Wines · Grands Vins" width={1000} height={846} priority
+                className="h-[76px] w-auto translate-y-[19px] md:hidden" />
+              <Image src="/images/logo-cream.png" alt="" aria-hidden width={1000} height={846} priority
+                className="hidden w-auto translate-y-[19px] [filter:drop-shadow(0_1px_8px_rgba(20,14,9,.6))] md:block md:h-[116px]" />
+            </>
+          )}
         </a>
 
         <nav aria-label="Primary" className="ml-12 hidden flex-1 items-center whitespace-nowrap xl:flex">

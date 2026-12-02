@@ -59,7 +59,15 @@ export default function Footer({ dictionary, lang }: { dictionary: any; lang: st
       </div>
 
       <div className="wrap">
-        <p className="border-t border-white/20 py-6 text-sm text-[#f3e6cf]">© {new Date().getFullYear()} Quinta da Touriga-Chã. All rights reserved.</p>
+        <div className="flex flex-col gap-4 border-t border-white/20 py-6 text-sm text-[#f3e6cf] md:flex-row md:items-center md:justify-between">
+          <p>© {new Date().getFullYear()} Quinta da Touriga-Chã. All rights reserved.</p>
+          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+            <li><a className={link} href={`${b}/privacy`}>{ft.privacy}</a></li>
+            <li><a className={link} href={`${b}/cookies`}>{ft.cookies}</a></li>
+            <li><a className={link} href={`${b}/legal`}>{ft.legal}</a></li>
+          </ul>
+        </div>
+        <p className="pb-8 text-sm text-[#f3e6cf]">{ft.responsible}</p>
       </div>
     </footer>
   )

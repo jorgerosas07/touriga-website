@@ -176,7 +176,12 @@
     "send": "Enviar Mensagem",
     "sending": "A enviar…",
     "success_title": "Mensagem recebida.",
-    "success_body": "Entraremos em contacto brevemente. Obrigado pelo seu interesse na Quinta da Touriga-Chã."
+    "success_body": "Entraremos em contacto brevemente. Obrigado pelo seu interesse na Quinta da Touriga-Chã.",
+    "consent": {
+      "before": "Ao enviar esta mensagem, aceita que usemos os seus dados para lhe responder. Veja a nossa ",
+      "link": "Política de Privacidade",
+      "after": "."
+    }
   },
   "footer": {
     "contact": "Coordenadas da Empresa",
@@ -185,7 +190,11 @@
     "press": "Artigos de Imprensa",
     "tech_sheets": "Fichas Técnicas",
     "prizes": "Lista de Prémios",
-    "download_note": "* Disponível para download"
+    "download_note": "* Disponível para download",
+    "privacy": "Política de Privacidade",
+    "cookies": "Política de Cookies",
+    "legal": "Aviso Legal",
+    "responsible": "Beba com moderação. Venda proibida a menores de 18 anos."
   },
   "nav": {
     "skip": "Saltar para o conteúdo",

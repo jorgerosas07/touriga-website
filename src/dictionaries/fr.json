@@ -176,7 +176,12 @@
     "send": "Envoyer le Message",
     "sending": "Envoi…",
     "success_title": "Message reçu.",
-    "success_body": "Nous vous contacterons très prochainement. Merci de votre intérêt pour la Quinta da Touriga-Chã."
+    "success_body": "Nous vous contacterons très prochainement. Merci de votre intérêt pour la Quinta da Touriga-Chã.",
+    "consent": {
+      "before": "En envoyant ce message, vous acceptez que nous utilisions vos coordonnées pour vous répondre. Voir notre ",
+      "link": "Politique de confidentialité",
+      "after": "."
+    }
   },
   "footer": {
     "contact": "Coordonnées de l'Entreprise",
@@ -185,7 +190,11 @@
     "press": "Articles de Presse",
     "tech_sheets": "Fiches Techniques",
     "prizes": "Liste des Prix",
-    "download_note": "* Disponible en téléchargement"
+    "download_note": "* Disponible en téléchargement",
+    "privacy": "Politique de confidentialité",
+    "cookies": "Politique de cookies",
+    "legal": "Mentions légales",
+    "responsible": "L’abus d’alcool est dangereux pour la santé. À consommer avec modération."
   },
   "nav": {
     "skip": "Aller au contenu",

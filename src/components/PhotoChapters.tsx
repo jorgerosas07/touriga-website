@@ -120,7 +120,6 @@ export default function PhotoChapters({ dictionary }: { dictionary: any }) {
             {items.map((_: any, i: number) => (
               <span key={i} className="h-[2px] flex-1 transition-colors duration-500 md:max-w-16" style={{ background: i <= on ? 'var(--accent)' : 'var(--line)' }} />
             ))}
-            <span className="muted ml-2 text-sm tabular-nums">{String(on + 1).padStart(2, '0')} / {String(n).padStart(2, '0')}</span>
           </div>
           <ol className="grid">
             {items.map((it: any, i: number) => (

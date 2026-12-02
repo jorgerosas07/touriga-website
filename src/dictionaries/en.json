@@ -176,7 +176,12 @@
     "send": "Send Message",
     "sending": "Sending…",
     "success_title": "Message received.",
-    "success_body": "We will be in touch shortly. Thank you for your interest in Quinta da Touriga-Chã."
+    "success_body": "We will be in touch shortly. Thank you for your interest in Quinta da Touriga-Chã.",
+    "consent": {
+      "before": "By sending this message you agree that we use your details to reply to you. See our ",
+      "link": "Privacy Policy",
+      "after": "."
+    }
   },
   "footer": {
     "contact": "Company Coordinates",
@@ -185,7 +190,11 @@
     "press": "Press Articles",
     "tech_sheets": "Tech Sheets",
     "prizes": "List of Prizes",
-    "download_note": "* Available for download"
+    "download_note": "* Available for download",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "legal": "Legal Notice",
+    "responsible": "Please enjoy responsibly. Not for sale to under 18s."
   },
   "nav": {
     "skip": "Skip to content",

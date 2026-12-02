@@ -19,7 +19,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
     <div className="pt-[var(--nav-h)]">
       <section className="py-12 md:py-16">
         <div className="wrap">
-          <ContactForm to="tourigaporto@gmail.com" countries={getCountries(lang)}
+          <ContactForm to="tourigaporto@gmail.com" consent={c.consent} privacyHref={`/${lang}/privacy`} countries={getCountries(lang)}
             labels={{ title: c.eyebrow, name: c.name, email: c.email, country: w.form.country, select: w.form.select, message: c.message, send: c.send, subject: c.eyebrow }} />
         </div>
       </section>

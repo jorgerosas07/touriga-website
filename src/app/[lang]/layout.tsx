@@ -7,6 +7,7 @@ import Footer from '@/components/Footer'
 import { getDictionary, LOCALES } from '@/lib/i18n'
 import { SITE_URL } from '@/lib/site'
 import JsonLd from '@/components/JsonLd'
+import { Analytics } from '@vercel/analytics/next'
 import { organizationSchema } from '@/lib/schema'
 
 const literata = Literata({
@@ -61,6 +62,7 @@ export default async function RootLayout({
             {children}
           </main>
           <Footer dictionary={dictionary} lang={resolvedParams.lang} />
+          <Analytics />
               </body>
     </html>
   )

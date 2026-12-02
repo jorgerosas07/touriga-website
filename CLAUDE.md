@@ -1,5 +1,8 @@
 @AGENTS.md
 
+# 🔒 Site com password até ao lançamento
+Enquanto a variável `SITE_PASSWORD` existir no Vercel (Project → Settings → Environment Variables), o site inteiro pede password (`src/middleware.ts`) e o `robots.txt` bloqueia os motores de busca. **Para abrir o site ao público: apagar `SITE_PASSWORD` no Vercel e voltar a fazer deploy.** Lembrar o Jorge quando falar em lançar.
+
 # ⚠️ MUITO IMPORTANTE — quando houver um domínio próprio (ou ao publicar com um)
 
 O endereço do site está assumido como `https://touriga-website.vercel.app` em vários sítios. **Quando o cliente tiver um domínio próprio, lembrar o Jorge (jorgetouriga@gmail.com) logo que ele fale em domínio, em publicar ou em SEO, e fazer isto tudo:**
@@ -14,6 +17,7 @@ O endereço do site está assumido como `https://touriga-website.vercel.app` em 
 8. Procurar no código por `vercel.app` e confirmar que já não sobra nenhum (`grep -rn "vercel.app" src public`).
 
 ## Também pendente antes do lançamento a sério
+- **Páginas legais** (`src/data/legal.ts`: Privacidade, Cookies, Aviso Legal, em EN/PT/FR, rascunho para um advogado rever). Preencher o que está entre `[parênteses retos]`: nome legal confirmado, registo comercial, capital social, autoria das fotografias, prazo de conservação (24 meses é uma proposta). O site usa Vercel Web Analytics (sem cookies, sem banner): ativar em Vercel → Project → Analytics → Enable (o advogado deve validar que dispensa banner). Se se acrescentar Google Analytics ou outro com cookies, pôr banner de consentimento e atualizar estas páginas; se houver venda online, rever tudo.
 - **Importadores de exemplo** em `src/lib/importers.ts` (dados falsos, marcados "Exemplo"): trocar pelos contactos reais e tirar a etiqueta.
 - **Traduções em PT e FR** (feitas por Claude, nunca revistas por quem domine a língua): texto do CEO, biografia, história da quinta, sexta geração, SEO.
 - **Formulário de contacto** só abre o programa de email do visitante (`mailto:`); ligar a um serviço de envio a sério (ex.: Resend) com a chave guardada nas variáveis do Vercel.

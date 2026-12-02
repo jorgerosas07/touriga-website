@@ -52,14 +52,22 @@ export default function Footer({ dictionary, lang }: { dictionary: any; lang: st
           <Image src="/images/logo-cream.png" alt="J. Rosas, Fine Wines · Grands Vins" width={1000} height={846} className="h-[154px] w-auto shrink-0 self-start sm:h-[173px]" />
           <div>
             <p className="mb-4 font-[family-name:var(--font-display)] text-xl">{ft.contact}</p>
-            <p className="text-[#f3e6cf]"><span className="brand-name block text-xl text-[#fbf7f0]">Jorge Rosas, Vinhos - Unipessoal Lda</span>Apartado 17<br />Quinta da Touriga, Chã<br />5150-909 Vila Nova De Foz Coa<br />Portugal</p>
+            <p className="text-[#f3e6cf]"><span className="brand-name block text-xl text-[#fbf7f0]">Jorge Rosas, Vinhos - Unipessoal Lda</span>Apartado 17<br />Quinta da Touriga, Chã<br />5150-909 Vila Nova De Foz Coa<br />Portugal<br />NIPC 505 289 369</p>
             <a className={`${link} mt-3 inline-block`} href="mailto:tourigaporto@gmail.com">tourigaporto@gmail.com</a>
           </div>
         </div>
       </div>
 
       <div className="wrap">
-        <p className="border-t border-white/20 py-6 text-sm text-[#f3e6cf]">© {new Date().getFullYear()} Quinta da Touriga-Chã. All rights reserved.</p>
+        <div className="flex flex-col gap-4 border-t border-white/20 py-6 text-sm text-[#f3e6cf] md:flex-row md:items-center md:justify-between">
+          <p>© {new Date().getFullYear()} Quinta da Touriga-Chã. All rights reserved.</p>
+          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+            <li><a className={link} href={`${b}/privacy`}>{ft.privacy}</a></li>
+            <li><a className={link} href={`${b}/cookies`}>{ft.cookies}</a></li>
+            <li><a className={link} href={`${b}/legal`}>{ft.legal}</a></li>
+          </ul>
+        </div>
+        <p className="pb-8 text-sm text-[#f3e6cf]">{ft.responsible}</p>
       </div>
     </footer>
   )

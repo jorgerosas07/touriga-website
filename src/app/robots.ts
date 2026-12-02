@@ -11,6 +11,8 @@ const AI_CRAWLERS = [
 ]
 
 export default function robots(): MetadataRoute.Robots {
+  // while the site is behind a password, nobody should index it
+  if (process.env.SITE_PASSWORD) return { rules: [{ userAgent: '*', disallow: '/' }] }
   return {
     rules: [
       { userAgent: '*', allow: '/', disallow: ['/compare/'] },

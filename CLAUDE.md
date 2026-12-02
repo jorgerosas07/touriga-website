@@ -14,7 +14,7 @@ O endereço do site está assumido como `https://touriga-website.vercel.app` em 
 8. Procurar no código por `vercel.app` e confirmar que já não sobra nenhum (`grep -rn "vercel.app" src public`).
 
 ## Também pendente antes do lançamento a sério
-- **Páginas legais** (`src/data/legal.ts`: Privacidade, Cookies, Aviso Legal, em EN/PT/FR, rascunho para um advogado rever). Preencher o que está entre `[parênteses retos]`: nome legal confirmado, registo comercial, capital social, autoria das fotografias, prazo de conservação (24 meses é uma proposta). Se houver analytics ou venda online, atualizar estas páginas e pôr banner de cookies.
+- **Páginas legais** (`src/data/legal.ts`: Privacidade, Cookies, Aviso Legal, em EN/PT/FR, rascunho para um advogado rever). Preencher o que está entre `[parênteses retos]`: nome legal confirmado, registo comercial, capital social, autoria das fotografias, prazo de conservação (24 meses é uma proposta). O site usa Vercel Web Analytics (sem cookies, sem banner): ativar em Vercel → Project → Analytics → Enable (o advogado deve validar que dispensa banner). Se se acrescentar Google Analytics ou outro com cookies, pôr banner de consentimento e atualizar estas páginas; se houver venda online, rever tudo.
 - **Importadores de exemplo** em `src/lib/importers.ts` (dados falsos, marcados "Exemplo"): trocar pelos contactos reais e tirar a etiqueta.
 - **Traduções em PT e FR** (feitas por Claude, nunca revistas por quem domine a língua): texto do CEO, biografia, história da quinta, sexta geração, SEO.
 - **Formulário de contacto** só abre o programa de email do visitante (`mailto:`); ligar a um serviço de envio a sério (ex.: Resend) com a chave guardada nas variáveis do Vercel.

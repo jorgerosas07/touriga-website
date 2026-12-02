@@ -23,10 +23,11 @@ const en: Record<LegalSlug, LegalDoc> = {
         'Email correspondence: the data you include in messages you send us, and our replies.',
         'Technical data: like most websites, our hosting provider records technical data when a page is requested (IP address, date and time, browser and page requested) for security and to keep the site working.',
         'Age confirmation: a cookie that records that you confirmed you are of legal drinking age (see the Cookie Policy). It does not identify you.',
+        'Visit statistics: we use Vercel Web Analytics to count visits and see which pages are read, from which countries and on which devices. It uses no cookies and does not follow you across websites or identify you; it works with anonymous, aggregated data.',
       ] },
       { h: '3. Why we use it and on what legal basis', ul: [
         'To answer your questions and requests, including visits to the estate and enquiries from importers and distributors. Legal basis: steps taken at your request before entering a contract, and our legitimate interest in answering those who write to us (Article 6(1)(b) and (f) GDPR).',
-        'To keep the website secure and working. Legal basis: our legitimate interest (Article 6(1)(f) GDPR).',
+        'To keep the website secure and working, and to understand in aggregate how it is used so we can improve it. Legal basis: our legitimate interest (Article 6(1)(f) GDPR).',
         'To meet legal obligations, where they apply (Article 6(1)(c) GDPR).',
       ], p: ['We do not use your data for automated decisions or profiling, and we do not sell it.'] },
       { h: '4. How long we keep it', p: [
@@ -60,8 +61,8 @@ const en: Record<LegalSlug, LegalDoc> = {
         'age_verified. First-party cookie. It remembers that you confirmed you are of legal drinking age, so we do not ask you again on each visit. It lasts one year. It is strictly necessary for the age confirmation you asked for and does not identify you or track you.',
       ] },
       { h: '3. Cookies we do not use', p: [
-        'This website does not use analytics cookies, advertising cookies, social-media cookies or any tracking technology, and it does not load content from third parties that would set cookies. Fonts and images are served from the site itself.',
-        'Because the only cookie is strictly necessary, we do not show a cookie banner. If we add analytics or any other non-essential cookie in the future, we will ask for your consent first and update this page.',
+        'This website does not use analytics cookies, advertising cookies, social-media cookies or any tracking technology that follows you, and it does not load content from third parties that would set cookies. Fonts and images are served from the site itself.',
+        'We count visits with Vercel Web Analytics, which does not use cookies or store anything on your device and works with anonymous, aggregated data. Because the only cookie is strictly necessary, we do not show a cookie banner. If we add any non-essential cookie in the future, we will ask for your consent first and update this page.',
       ] },
       { h: '4. How to control cookies', p: ['You can delete or block cookies in your browser settings. If you delete the age_verified cookie, the site will ask you to confirm your age again on your next visit. Blocking it altogether may mean the age confirmation appears on every page load.'] },
       { h: '5. More information', p: [`For questions about cookies, write to ${EMAIL}. See also our Privacy Policy.`] },
@@ -111,10 +112,11 @@ const pt: Record<LegalSlug, LegalDoc> = {
         'Correspondência por email: os dados que incluir nas mensagens que nos enviar e as nossas respostas.',
         'Dados técnicos: como a maioria dos sites, o fornecedor de alojamento regista dados técnicos quando uma página é pedida (endereço IP, data e hora, navegador e página pedida), para segurança e bom funcionamento do site.',
         'Confirmação de idade: um cookie que regista que confirmou ter idade legal para consumir álcool (ver a Política de Cookies). Não o identifica.',
+        'Estatísticas de visitas: usamos o Vercel Web Analytics para contar visitas e ver que páginas são lidas, de que países e em que dispositivos. Não usa cookies nem o segue entre sites nem o identifica; trabalha com dados anónimos e agregados.',
       ] },
       { h: '3. Para que usamos e com que fundamento legal', ul: [
         'Para responder às suas questões e pedidos, incluindo visitas à quinta e contactos de importadores e distribuidores. Fundamento: diligências pré-contratuais a seu pedido e o nosso interesse legítimo em responder a quem nos escreve (artigo 6.º, n.º 1, alíneas b) e f), do RGPD).',
-        'Para manter o site seguro e a funcionar. Fundamento: o nosso interesse legítimo (artigo 6.º, n.º 1, alínea f), do RGPD).',
+        'Para manter o site seguro e a funcionar, e para perceber de forma agregada como é usado, a fim de o melhorar. Fundamento: o nosso interesse legítimo (artigo 6.º, n.º 1, alínea f), do RGPD).',
         'Para cumprir obrigações legais, quando aplicáveis (artigo 6.º, n.º 1, alínea c), do RGPD).',
       ], p: ['Não tomamos decisões automatizadas nem fazemos definição de perfis, e não vendemos os seus dados.'] },
       { h: '4. Durante quanto tempo os conservamos', p: [
@@ -148,8 +150,8 @@ const pt: Record<LegalSlug, LegalDoc> = {
         'age_verified. Cookie próprio. Regista que confirmou ter idade legal para consumir álcool, para não lhe perguntarmos de novo em cada visita. Dura um ano. É estritamente necessário para a confirmação de idade que lhe é pedida e não o identifica nem o acompanha.',
       ] },
       { h: '3. Cookies que não usamos', p: [
-        'Este site não usa cookies de análise, de publicidade, de redes sociais nem qualquer tecnologia de rastreio, e não carrega conteúdos de terceiros que coloquem cookies. As fontes e as imagens são servidas pelo próprio site.',
-        'Como o único cookie é estritamente necessário, não mostramos um banner de cookies. Se no futuro acrescentarmos análise ou qualquer outro cookie não essencial, pediremos primeiro o seu consentimento e atualizaremos esta página.',
+        'Este site não usa cookies de análise, de publicidade, de redes sociais nem qualquer tecnologia de rastreio que o acompanhe, e não carrega conteúdos de terceiros que coloquem cookies. As fontes e as imagens são servidas pelo próprio site.',
+        'Contamos as visitas com o Vercel Web Analytics, que não usa cookies nem guarda nada no seu dispositivo e trabalha com dados anónimos e agregados. Como o único cookie é estritamente necessário, não mostramos um banner de cookies. Se no futuro acrescentarmos qualquer cookie não essencial, pediremos primeiro o seu consentimento e atualizaremos esta página.',
       ] },
       { h: '4. Como controlar os cookies', p: ['Pode apagar ou bloquear cookies nas definições do seu navegador. Se apagar o cookie age_verified, o site pedirá de novo a confirmação de idade na próxima visita. Se o bloquear por completo, a confirmação de idade pode aparecer em cada página.'] },
       { h: '5. Mais informação', p: [`Para questões sobre cookies, escreva para ${EMAIL}. Veja também a nossa Política de Privacidade.`] },
@@ -199,10 +201,11 @@ const fr: Record<LegalSlug, LegalDoc> = {
         'Correspondance par e-mail : les données figurant dans les messages que vous nous envoyez, et nos réponses.',
         'Données techniques : comme la plupart des sites, notre hébergeur enregistre des données techniques lors de la demande d’une page (adresse IP, date et heure, navigateur et page demandée), pour la sécurité et le bon fonctionnement du site.',
         'Confirmation de l’âge : un cookie qui enregistre que vous avez confirmé avoir l’âge légal pour consommer de l’alcool (voir la Politique de cookies). Il ne vous identifie pas.',
+        'Statistiques de visite : nous utilisons Vercel Web Analytics pour compter les visites et voir quelles pages sont lues, depuis quels pays et sur quels appareils. Il n’utilise pas de cookies, ne vous suit pas d’un site à l’autre et ne vous identifie pas ; il travaille avec des données anonymes et agrégées.',
       ] },
       { h: '3. Pourquoi nous les utilisons et sur quelle base légale', ul: [
         'Pour répondre à vos questions et demandes, y compris les visites du domaine et les demandes d’importateurs et de distributeurs. Base légale : mesures précontractuelles prises à votre demande et notre intérêt légitime à répondre à ceux qui nous écrivent (article 6, paragraphe 1, points b) et f), du RGPD).',
-        'Pour assurer la sécurité et le fonctionnement du site. Base légale : notre intérêt légitime (article 6, paragraphe 1, point f), du RGPD).',
+        'Pour assurer la sécurité et le fonctionnement du site, et comprendre de façon agrégée comment il est utilisé afin de l’améliorer. Base légale : notre intérêt légitime (article 6, paragraphe 1, point f), du RGPD).',
         'Pour respecter des obligations légales, lorsqu’elles s’appliquent (article 6, paragraphe 1, point c), du RGPD).',
       ], p: ['Nous ne prenons aucune décision automatisée, ne faisons pas de profilage et ne vendons pas vos données.'] },
       { h: '4. Combien de temps nous les conservons', p: [
@@ -236,8 +239,8 @@ const fr: Record<LegalSlug, LegalDoc> = {
         'age_verified. Cookie propre au site. Il enregistre que vous avez confirmé avoir l’âge légal pour consommer de l’alcool, afin de ne pas vous le redemander à chaque visite. Il dure un an. Il est strictement nécessaire à la confirmation d’âge qui vous est demandée et ne vous identifie ni ne vous suit.',
       ] },
       { h: '3. Les cookies que nous n’utilisons pas', p: [
-        'Ce site n’utilise ni cookies d’analyse, ni cookies publicitaires, ni cookies de réseaux sociaux, ni aucune technologie de suivi, et ne charge pas de contenus de tiers qui déposeraient des cookies. Les polices et les images sont servies par le site lui-même.',
-        'Le seul cookie étant strictement nécessaire, nous n’affichons pas de bandeau de cookies. Si nous ajoutons à l’avenir un outil d’analyse ou tout autre cookie non essentiel, nous demanderons d’abord votre consentement et mettrons cette page à jour.',
+        'Ce site n’utilise ni cookies d’analyse, ni cookies publicitaires, ni cookies de réseaux sociaux, ni aucune technologie de suivi qui vous suive, et ne charge pas de contenus de tiers qui déposeraient des cookies. Les polices et les images sont servies par le site lui-même.',
+        'Nous comptons les visites avec Vercel Web Analytics, qui n’utilise pas de cookies, n’enregistre rien sur votre appareil et travaille avec des données anonymes et agrégées. Le seul cookie étant strictement nécessaire, nous n’affichons pas de bandeau de cookies. Si nous ajoutons à l’avenir un cookie non essentiel, nous demanderons d’abord votre consentement et mettrons cette page à jour.',
       ] },
       { h: '4. Comment contrôler les cookies', p: ['Vous pouvez supprimer ou bloquer les cookies dans les paramètres de votre navigateur. Si vous supprimez le cookie age_verified, le site vous demandera de confirmer à nouveau votre âge à votre prochaine visite. Si vous le bloquez complètement, la confirmation d’âge peut apparaître à chaque page.'] },
       { h: '5. Plus d’informations', p: [`Pour toute question sur les cookies, écrivez à ${EMAIL}. Voir aussi notre Politique de confidentialité.`] },

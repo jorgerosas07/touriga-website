@@ -13,6 +13,7 @@ export function organizationSchema(lang: string, description: string) {
       name: 'Quinta da Touriga-Chã',
       alternateName: 'Quinta da Touriga',
       legalName: 'Jorge Rosas, Vinhos - Unipessoal Lda',
+      taxID: '505289369',
       url: `${SITE_URL}/${lang}`,
       logo: `${SITE_URL}/images/logo-bordeaux.png`,
       image: `${SITE_URL}/og.jpg`,

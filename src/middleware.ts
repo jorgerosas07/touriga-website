@@ -5,7 +5,24 @@ import type { NextRequest } from 'next/server'
 const locales = ['en', 'pt', 'fr']
 const defaultLocale = 'en'
 
+// While SITE_PASSWORD is set (Vercel → Settings → Environment Variables), the whole site asks for a password.
+// Remove the variable and redeploy to open the site to the public.
+function locked(request: NextRequest) {
+  const password = process.env.SITE_PASSWORD
+  if (!password) return null
+  const header = request.headers.get('authorization')
+  if (header?.startsWith('Basic ')) {
+    try {
+      const decoded = atob(header.slice(6))
+      if (decoded.slice(decoded.indexOf(':') + 1) === password) return null
+    } catch {}
+  }
+  return new NextResponse('Password required', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="Quinta da Touriga-Chã", charset="UTF-8"', 'X-Robots-Tag': 'noindex, nofollow' } })
+}
+
 export function middleware(request: NextRequest) {
+  const blocked = locked(request)
+  if (blocked) return blocked
   const { pathname } = request.nextUrl
   
   // 1. AGE GATE LOGIC (Cookie Check)

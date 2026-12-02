@@ -1,5 +1,8 @@
 @AGENTS.md
 
+# 🔒 Site com password até ao lançamento
+Enquanto a variável `SITE_PASSWORD` existir no Vercel (Project → Settings → Environment Variables), o site inteiro pede password (`src/middleware.ts`) e o `robots.txt` bloqueia os motores de busca. **Para abrir o site ao público: apagar `SITE_PASSWORD` no Vercel e voltar a fazer deploy.** Lembrar o Jorge quando falar em lançar.
+
 # ⚠️ MUITO IMPORTANTE — quando houver um domínio próprio (ou ao publicar com um)
 
 O endereço do site está assumido como `https://touriga-website.vercel.app` em vários sítios. **Quando o cliente tiver um domínio próprio, lembrar o Jorge (jorgetouriga@gmail.com) logo que ele fale em domínio, em publicar ou em SEO, e fazer isto tudo:**

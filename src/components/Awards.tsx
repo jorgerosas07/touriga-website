@@ -19,8 +19,8 @@ export default function Awards({ dictionary, lang }: { dictionary: any; lang: st
           <li className="flex items-center bg-[var(--brand)] p-7 text-[#fbf7f0] sm:col-span-2 md:p-9 lg:row-span-2">
             <p className="font-[family-name:var(--font-display)] text-2xl leading-snug md:text-[32px] md:leading-tight lg:text-[40px]">{data.record.text[i]}</p>
           </li>
-          {data.highlights.map((h) => (
-            <li key={h.line[0]} className="border border-[var(--line)] bg-[var(--bg)] p-6">
+          {data.highlights.map((h, k) => (
+            <li key={h.line[0]} className={k < 2 ? 'border border-[var(--line)] bg-[var(--bg)] p-6' : 'border-t border-[var(--line)] pt-6'}>
               <p className="font-[family-name:var(--font-display)] text-5xl leading-none text-[var(--accent)]">{h.big[i]}</p>
               <p className="mt-4 text-lg font-medium leading-snug">{h.line[i]}</p>
               <p className="muted mt-2 text-[15px] leading-snug">{h.sub[i]}</p>

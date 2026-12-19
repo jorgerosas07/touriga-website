@@ -18,7 +18,7 @@ O endereço do site está assumido como `https://touriga-website.vercel.app` em 
 
 ## Também pendente antes do lançamento a sério
 - **Páginas legais** (`src/data/legal.ts`: Privacidade, Cookies, Aviso Legal, em EN/PT/FR, rascunho para um advogado rever). Preencher o que está entre `[parênteses retos]`: nome legal confirmado, registo comercial, capital social, autoria das fotografias, prazo de conservação (24 meses é uma proposta). O site usa Vercel Web Analytics (sem cookies, sem banner): ativar em Vercel → Project → Analytics → Enable (o advogado deve validar que dispensa banner). Se se acrescentar Google Analytics ou outro com cookies, pôr banner de consentimento e atualizar estas páginas; se houver venda online, rever tudo.
-- **Importadores de exemplo** em `src/lib/importers.ts` (dados falsos, marcados "Exemplo"): trocar pelos contactos reais e tirar a etiqueta.
+- **Importadores de exemplo** em `src/lib/importers.ts` (dados falsos, marcados "Exemplo"): já são reais o Canadá (AB2vin, Quebec; FWP, Ontário), o Brasil (Épice), Inglaterra (Southern Wines) e Macau/Hong Kong (Vinomac). Faltam os contactos reais de Portugal, Suécia e Luxemburgo. Confirmar o site do Southern Wines (`https://southernwines.co.uk`, escrito sem a ligação exata) e se o Vinomac atende mesmo Hong Kong.
 - **Traduções em PT e FR** (feitas por Claude, nunca revistas por quem domine a língua): texto do CEO, biografia, história da quinta, sexta geração, SEO.
 - **Formulário de contacto** só abre o programa de email do visitante (`mailto:`); ligar a um serviço de envio a sério (ex.: Resend) com a chave guardada nas variáveis do Vercel.
 - **Página `/compare`** (capturas das versões do site): apagar `public/compare/` e a entrada `compare` do `matcher` em `src/middleware.ts`.

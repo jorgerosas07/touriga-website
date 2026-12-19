@@ -8,6 +8,13 @@ export default function WhereToFind({ dictionary, lang }: { dictionary: any; lan
   const w = dictionary.where
   const names = new Intl.DisplayNames([intlLocale(lang)], { type: 'region' })
   const order = REGIONS
+  const labels = w.importers
+  // one popover per market: titled "Agent" when every contact is an agent, "Importers" otherwise; "Example" only for placeholders
+  const props = (list: typeof IMPORTERS[string]) => ({
+    importers: list, labels,
+    title: list.length > 0 && list.every((i) => i.role === 'agent') ? labels.agent : labels.title,
+    example: list.some((i) => i.example) ? labels.example : '',
+  })
   return (
     <section id="where" className="min-h-[calc(100svh-var(--nav-h))] py-12 md:py-16">
       <div className="wrap">
@@ -23,11 +30,11 @@ export default function WhereToFind({ dictionary, lang }: { dictionary: any; lan
                     {r.provinces && c === 'CA' ? (
                       <>
                         {n}: {r.provinces[lang as 'en' | 'pt' | 'fr'].map((prov, k) => (
-                          <span key={prov}>{k > 0 && ', '}<ImportersPopover label={prov} importers={IMPORTERS[k === 0 ? 'CA-ON' : 'CA-QC']} title={w.importers.title} example={w.importers.example} /></span>
+                          <span key={prov}>{k > 0 && ', '}<ImportersPopover label={prov} {...props(IMPORTERS[k === 0 ? 'CA-ON' : 'CA-QC'])} /></span>
                         ))}
                       </>
                     ) : (
-                      <ImportersPopover label={n} importers={IMPORTERS[c] ?? []} title={w.importers.title} example={w.importers.example} />
+                      <ImportersPopover label={n} {...props(IMPORTERS[c] ?? [])} alignRight={r.key === 'as'} />
                     )}
                   </li>
                 ))}

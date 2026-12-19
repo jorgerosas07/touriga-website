@@ -221,7 +221,12 @@
     },
     "importers": {
       "title": "Importers",
-      "example": "Example"
+      "example": "Example",
+      "agent": "Agent",
+      "importer": "Importer",
+      "website": "Website",
+      "contact": "Contact",
+      "mobile": "Mobile"
     }
   },
   "quinta": {
@@ -287,7 +292,7 @@
     },
     "where": {
       "title": "Where to find us | Quinta da Touriga-Chã",
-      "description": "Where to find the wines: Portugal, Canada (Ontario and Quebec), Brazil, Sweden, Luxembourg, the United Kingdom and Macao."
+      "description": "Where to find the wines: Portugal, Canada (Ontario and Quebec), Brazil, Sweden, Luxembourg, the United Kingdom, Macao and Hong Kong."
     },
     "contact": {
       "title": "Contact Us | Quinta da Touriga-Chã",

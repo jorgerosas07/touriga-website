@@ -6,6 +6,6 @@ export const REGIONS: Region[] = [
   { key: 'na', codes: ['CA'], provinces: { en: ['Ontario', 'Quebec'], pt: ['Ontário', 'Quebeque'], fr: ['Ontario', 'Québec'] } },
   { key: 'sa', codes: ['BR'] },
   { key: 'eu', codes: ['PT', 'SE', 'LU', 'GB'] },
-  { key: 'as', codes: ['MO'] },
+  { key: 'as', codes: ['MO', 'HK'] },
 ]
 

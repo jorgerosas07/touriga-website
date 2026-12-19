@@ -4,8 +4,10 @@ import { useEffect, useId, useRef, useState } from 'react'
 import type { Importer } from '@/lib/importers'
 
 // A place name that opens its importers' contacts on hover, on tap or with the keyboard.
-export default function ImportersPopover({ label, importers, title, example }: {
-  label: string; importers: Importer[]; title: string; example: string
+export type PopoverLabels = { agent: string; importer: string; website: string; contact: string; mobile: string }
+
+export default function ImportersPopover({ label, importers, title, example, labels, alignRight }: {
+  label: string; importers: Importer[]; title: string; example: string; labels: PopoverLabels; alignRight?: boolean
 }) {
   const [open, setOpen] = useState(false)
   const box = useRef<HTMLSpanElement>(null)
@@ -28,18 +30,21 @@ export default function ImportersPopover({ label, importers, title, example }: {
       </button>
       {open && (
         <div id={id} role="region" aria-label={`${title}: ${label}`}
-          className="absolute left-0 top-full z-20 w-full border border-[var(--line)] bg-[var(--bg)] p-5 md:w-[22rem]">
+          className={`absolute top-full z-20 w-full border border-[var(--line)] bg-[var(--bg)] p-5 md:w-[22rem] ${alignRight ? 'right-0' : 'left-0'}`}>
           <p className="mb-4 flex items-center justify-between gap-3 text-sm">
             <span className="label !text-[12px]">{title}</span>
-            <span className="muted text-[12px] uppercase tracking-wider">{example}</span>
+            {example && <span className="muted text-[12px] uppercase tracking-wider">{example}</span>}
           </p>
           <ul className="grid gap-5">
             {importers.map((i) => (
               <li key={i.email} className="leading-snug">
                 <p className="font-medium">{i.name}</p>
-                <p className="muted text-[15px]">{i.city}</p>
-                <p className="mt-1 text-[15px]"><a className="link !font-normal" href={`mailto:${i.email}`}>{i.email}</a></p>
-                <p className="text-[15px]"><a className="link !font-normal" href={`tel:${i.phone.replace(/\s/g, '')}`}>{i.phone}</a></p>
+                {(i.role === 'agent' ? labels.agent : labels.importer) !== title && <p className="muted text-[13px] uppercase tracking-wider">{i.role === 'agent' ? labels.agent : labels.importer}</p>}
+                {i.address && <p className="muted mt-1 text-[15px]">{i.address.map((l, k) => <span key={k}>{k > 0 && <br />}{l}</span>)}</p>}
+                <p className="mt-2 text-[15px]"><a className="link !font-normal break-all" href={`mailto:${i.email}`}>{i.email}</a></p>
+                {i.phone && <p className="text-[15px]"><a className="link !font-normal" href={`tel:${i.phone.replace(/[^+\d]/g, '')}`}>{i.phone}</a></p>}
+                {i.contact && <p className="text-[15px]"><span className="muted">{labels.contact}: </span>{i.contact}{i.mobile && <> · <a className="link !font-normal" href={`tel:${i.mobile.replace(/[^+\d]/g, '')}`}>{i.mobile}</a></>}</p>}
+                {i.website && <p className="text-[15px]"><a className="link !font-normal break-all" href={i.website} target="_blank" rel="noopener noreferrer">{labels.website}: {i.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a></p>}
               </li>
             ))}
           </ul>
